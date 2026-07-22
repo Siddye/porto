@@ -53,7 +53,7 @@ Untuk menjalankan proyek ini di perangkat Anda sendiri, silakan ikuti langkah-la
 ## 👨‍💻 Tentang Saya
 
 **Raffi Cassidy Chandra** (@Sidco / GitHub: [Siddye](https://github.com/Siddye))
-*Software Engineer & Game Developer*
+*Software Engineer & Game Developer
 
 > "Building games, crafting stories, and learning new things every day. Current quest: turning ideas into reality."
 
